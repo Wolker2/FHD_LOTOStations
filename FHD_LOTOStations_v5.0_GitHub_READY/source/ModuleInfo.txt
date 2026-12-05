@@ -1,0 +1,30 @@
+Name=FHD_LOTOStations
+Section=FHD_MODS
+Author=Prolog_D
+Dependence=
+Conflict=
+Priority=2
+Languages=Rus
+SmallDescription=<color=0,132,15>Поиск космических станций + Лотерея</color>
+SmallDescription=<color=255,215,0>вер. 5.0</color>
+SmallDescription=Поиск станций по всем открытым секторам и полугодовая галактическая лотерея.
+FullDescription=Позволяет находить станции выбранного типа с указанием системы, сектора, названия станции и расы владельца. Для пиратских баз дополнительно отображается раса экипажа.
+FullDescription=<color=0,132,15>Лотерея:</color> раз в 182 игровых дня на 60 дней выбирается одна случайная станция. Участие бесплатное, на каждый тираж дается только одна попытка.
+FullDescription=<color=0,132,15>Защита:</color> результат фиксируется во внешнем логе до выдачи приза. Загрузка старого сохранения (Save/Load) не позволяет сгенерировать новое число и возвращает уже выигранный приз.
+FullDescription=<color=0,132,15>Награды:</color> раздельные таблицы призов в зависимости от коалиции/фракции и текущего звания. Точное совпадение приносит деньги, а на высоких званиях — дополнительный шанс получить корпус; разница ±1 дает оборудование; разница ±2 — микромодуль или артефакт в соответствии со званием.
+FullDescription=<color=0,132,15>Баланс:</color> стандартное оборудование получает случайную расу и тип, ЧД-оборудование остается ЧД; вес базового/обычного/среднего составляет от 10 до 100 т, хорошего и выше — от 10 до 40 т. Оборудование и микромодули ограничены текущим ГТУ (галактическим техуровнем); артефакты от ГТУ не зависят.
+FullDescription=<color=0,132,15>(Легально)</color>
+Version=ver.5.0
+SmallDescription=------------------------------------  <color=0,200,255>ENG</color>  ----------------------------------------
+FullDescription= ------------------------------------  <color=0,200,255>ENG</color>  ----------------------------------------
+Languages=Eng
+SmallDescription=<color=0,132,15>Space Station Search + Lottery</color>
+SmallDescription=<color=255,215,0>ver. 5.0</color>
+SmallDescription=Search for stations across all discovered sectors, plus a semi-annual galactic lottery.
+FullDescription=Allows you to locate stations of the selected type, displaying the system, sector, station name, and owner race. For pirate stations, the crew race is also specified.
+FullDescription=<color=0,132,15>Lottery:</color> Once every 182 in-game days, a random station is selected for 60 days. Participation is free; only one attempt is allowed per draw.
+FullDescription=<color=0,132,15>Protection:</color> The result is recorded in an external log before the prize is awarded. Loading an older save prevents rerolling the winning number and restores the previously won prize.
+FullDescription=<color=0,132,15>Rewards:</color> Separate reward tables based on faction and current rank. An exact match awards credits and, at higher ranks, a chance to win a hull; a ±1 difference awards equipment; a ±2 difference awards a micromodule or artifact matching your rank.
+FullDescription=<color=0,132,15>Balance:</color> Standard equipment receives a random race and type; BH (Black Hole) equipment retains its BH status. Weight ranges from 10 to 100 t for basic/common/average gear, and 10 to 40 t for good tier and above. Equipment and micromodules are capped by the current GTL (Galactic Tech Level); artifacts are not limited by GTL.
+FullDescription=<color=0,132,15>(Legal)</color>
+Version=ver.5.0

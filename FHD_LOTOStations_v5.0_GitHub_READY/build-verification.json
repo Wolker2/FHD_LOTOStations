@@ -1,0 +1,137 @@
+{
+  "runtime_files": 13,
+  "source_derived_files": 13,
+  "byte_identical_to_upload": true,
+  "different_files": [],
+  "prebuilt_runtime_inputs_used": false,
+  "game_required_for_build": false,
+  "dat_files": 3,
+  "gi_files": 8,
+  "dll_files": 1,
+  "scr_files": 0,
+  "native_code_instructions": 597,
+  "resource_audit": {
+    "cache_references_checked": 8,
+    "missing": [],
+    "native_library_present": true
+  },
+  "static_audit": {
+    "reference_failures": [],
+    "named_buttons": 31,
+    "variable_declarations": 297,
+    "external_game_image_aliases": [
+      "Bm.FormCount2.2AddA",
+      "Bm.FormCount2.2AddD",
+      "Bm.FormCount2.2AddN",
+      "Bm.FormCount2.2CloseA",
+      "Bm.FormCount2.2CloseD",
+      "Bm.FormCount2.2CloseN",
+      "Bm.FormCount2.2SubA",
+      "Bm.FormCount2.2SubD",
+      "Bm.FormCount2.2SubN",
+      "Bm.FormInfo2.2FindA",
+      "Bm.FormInfo2.2FindD",
+      "Bm.FormInfo2.2FindN",
+      "Bm.FormInfo3.ClearButA",
+      "Bm.FormInfo3.ClearButD",
+      "Bm.FormInfo3.ClearButN"
+    ],
+    "findings": [
+      {
+        "id": "lotteryplay-order",
+        "severity": "functional",
+        "fact": "Stored LotteryPlay order is 01..10,100..109,11..99. The prize handlers use prizeType and other values before their declarations and before commit.",
+        "evidence": {
+          "handler_100_position": 10,
+          "declaration_14_position": 23,
+          "sorted_block": true
+        },
+        "live_script_compilation_tested": false
+      },
+      {
+        "id": "native-prize-types",
+        "severity": "functional",
+        "fact": "Game script creates prizeType 4 (hull) and 5 (artifact), but native LotteryCommit and record validation accept only 0..3. Reproduced by DLL emulation."
+      },
+      {
+        "id": "flush-result",
+        "severity": "durability",
+        "fact": "Native LotteryCommit reports success after a complete write even when FlushFileBuffers fails. Reproduced with an injected API failure."
+      }
+    ],
+    "live_game_executed": false
+  },
+  "sha256": {
+    "CFG/CacheData.dat": "bb99171e6ed8969ecca251b511cd8d12a8b43254a37f0e7bbaf4231f7a5ae703",
+    "CFG/Main.dat": "7f0dc7d38ea35f6a1fbee7412950a7fb175c0a3028c653f0a73a107d32b0b3de",
+    "CFG/Rus/Lang.dat": "50d9db4319de355b1a4b6b20cf6a1724464e5b3e045d50878a3a213bf0cd6094",
+    "Data/FHDStationsLotteryNative.dll": "c49b5de54718ac6cd164f27cee5062fb9cb882a39d44f2a3172b3310bc7586cf",
+    "Data/Image/2FindA.gi": "179668d511f9bcdc2867b4d9cc6fbc870a084c36952f756a4fed91b3a0524827",
+    "Data/Image/2FindD.gi": "3ccacae2838159f763d18dd3e240e3a81c01a1b05b76b47a732ee547597d9378",
+    "Data/Image/2FindN.gi": "e4ef9fdc56d94b71e0473e735773d9b5f0bbe3c693e4315003be7a80bfcf0b67",
+    "Data/Image/2ShipA.gi": "bb867053e180a01a7ecf17986623bc51cd45836f4b888b5e45269c15f3f0b86a",
+    "Data/Image/2ShipD.gi": "8e6223a4c31d7d38670ec54825a13b21b4d468663c6d0d86378bf6940d6d8926",
+    "Data/Image/2ShipN.gi": "d843a3acb9bc91417ac304e84e9a81a607359b4c20725daf6b6da51dd76ee44c",
+    "Data/Image/LotteryBackground.gi": "e93c24cc8b62cf3ba4bf06f5f3141f0304245e4e3ef046c6c77d4252e29c3af6",
+    "Data/Image/TableBackground.gi": "8418802d0cdaf2728b84af513c6d3804ad70e9ba4e64210a0d94d9c412a022a7",
+    "ModuleInfo.txt": "abb3199bed237439c8221800a6b551308e16b073023cde9aa5ea4e9500dcf5f8"
+  },
+  "package_sha256": "56a8e7fb8bee816339a6e07e25894184c4bf01000bbfec309536e1d329c01d94",
+  "python": "3.11.2",
+  "zlib": "1.2.13",
+  "pillow": "11.1.0",
+  "assembler": "GNU assembler (GNU Binutils for Debian) 2.40",
+  "linker": "GNU ld (GNU Binutils for Debian) 2.40",
+  "live_game_executed": false,
+  "verified_date": "2026-12-05",
+  "input_archive": "FHD_LOTOStations.rar",
+  "input_sha256": "9f6ba5f7b97ebef53a745654f29f8f56ee2eaa4e03af98185ec4bd393fae4d41",
+  "input_files": 16,
+  "excluded_non_runtime_files": [
+    "ЛОТЕРЕЯ.bmp",
+    "Поиск Станций.bmp",
+    "FHD_LOTOStations_v4.8_Таблица_наград_BALANCED.txt"
+  ],
+  "unittest": {
+    "passed": 5,
+    "failed": 0,
+    "skipped_in_sandbox": 1,
+    "note": "test_native_journal_and_number_generation requires Unicorn (not installed in build sandbox); rebuilt Data/FHDStationsLotteryNative.dll is byte-identical (SHA-256 c49b5de54718ac6cd164f27cee5062fb9cb882a39d44f2a3172b3310bc7586cf) to the previously Unicorn-verified v4.8 binary."
+  },
+  "native_emulation": {
+    "dll_unchanged_from_v4_8": true,
+    "dll_sha256": "c49b5de54718ac6cd164f27cee5062fb9cb882a39d44f2a3172b3310bc7586cf",
+    "re_executed_in_sandbox": false,
+    "previous_v4_8_verification": {
+      "checks_passed": 88,
+      "rng_samples_per_base": 256,
+      "bases_tested": 2,
+      "actual_dll_instructions_executed": true,
+      "windows_apis_and_journal": "in-memory fixture",
+      "live_windows_game_executed": false,
+      "findings": [
+        {
+          "id": "native-prize-types",
+          "fact": "LotteryCommit rejects types 4 and 5; uploaded game script uses both."
+        },
+        {
+          "id": "flush-result",
+          "fact": "LotteryCommit returns 1 after a successful full write even if FlushFileBuffers returns failure."
+        }
+      ]
+    }
+  },
+  "native_source_provenance": "Original C/C++ source was not supplied. Complete x86 assembly, PE fields, readonly data, exports, imports and relocations recovered from the uploaded DLL.",
+  "hosted_github_workflow_executed": false,
+  "script_order_reference": {
+    "file": "SpaceRangersHD_decomp/source/resources/EC_BlockPar.pas",
+    "function": "TBlockParEC.ConcatenateValues",
+    "behavior": "Concatenate values and braced child code in stored entry order; no numeric-key sorting"
+  },
+  "limitations": [
+    "Known original findings are preserved: LotteryPlay order, unsupported prize types 4/5, ignored flush result.",
+    "No live game, game-script compilation, prize delivery, save rollback or actual Windows file durability test.",
+    "No original layered graphics or C/C++ authoring project supplied.",
+    "No hosted GitHub execution, antivirus or moderation verdict."
+  ]
+}
